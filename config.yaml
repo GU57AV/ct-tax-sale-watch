@@ -1,0 +1,96 @@
+# ct-tax-sale-watch configuration
+# Edit this file to change which towns alert you and which pages are watched.
+
+home:
+  name: East Lyme, CT
+  lat: 41.3567
+  lon: -72.2300
+
+# Properties in these towns are "in area": fully researched and sent as alerts.
+alert_towns:
+  - East Lyme
+  - Old Lyme
+  - Lyme
+  - Salem
+  - Montville
+  - Waterford
+  - New London
+  - Groton
+  - Ledyard
+  - Stonington
+  - North Stonington
+  - Norwich
+  - Preston
+  - Colchester
+  - East Haddam
+  - Old Saybrook
+
+# Also treat any geocoded property within this many miles of home as in area.
+alert_radius_miles: 25
+
+# Villages / post-office names that notices sometimes use instead of the town.
+village_aliases:
+  Niantic: East Lyme
+  Flanders: East Lyme
+  Uncasville: Montville
+  Oakdale: Montville
+  Quaker Hill: Waterford
+  Gales Ferry: Ledyard
+  Mystic: Stonington        # Mystic is split between Groton and Stonington; assessor lookup tries both
+  Old Mystic: Stonington
+  Pawcatuck: Stonington
+  Noank: Groton
+  Hadlyme: Lyme
+  Moodus: East Haddam
+  Jewett City: Griswold
+
+sources:
+  cttaxsales:
+    enabled: true
+    upcoming: https://cttaxsales.com/upcoming-tax-sales/
+    postponed: https://cttaxsales.com/postponed-tax-sales/
+    completed: https://cttaxsales.com/recently-completed-tax-sales/
+
+  # Town pages to watch for new tax-sale notices or PDFs. Any new link whose text or URL
+  # matches the keywords below triggers an alert. Fix a URL here if a town redesigns its site.
+  town_pages:
+    - {town: East Lyme, url: "https://eltownhall.com/?s=tax+sale"}
+    - {town: Old Lyme, url: "https://oldlyme-ct.gov/248/Tax-Office-Legal-Public-Notices"}
+    - {town: Old Lyme, url: "https://oldlyme-ct.gov/245"}
+    - {town: Lyme, url: "https://townlyme.org/?s=tax+sale"}
+    - {town: Lyme, url: "https://townlyme.org/town-lyme-news/"}
+    - {town: Waterford, url: "https://waterfordct.org/196/Tax-Collector"}
+    - {town: Groton, url: "https://groton-ct.gov/departments/finance/tax.php"}
+    - {town: Montville, url: "https://www.townofmontville.org/department-services/tax-collection/"}
+    - {town: New London, url: "https://newlondonct.gov/tax-collector"}
+    - {town: Salem, url: "https://www.salemct.gov/news"}
+    - {town: Stonington, url: "https://www.stonington-ct.gov/node/2171"}
+    - {town: North Stonington, url: "https://www.northstoningtonct.gov/tax-collector"}
+    - {town: Colchester, url: "https://www.colchesterct.gov/node/29163"}
+    - {town: East Haddam, url: "https://www.easthaddam.org/departments/tax_collector/legal-notices"}
+
+  keywords: 'tax[\s_-]*sale|tax[\s_-]*auction|sale[\s_-]+of[\s_-]+real[\s_-]+estate[\s_-]+for[\s_-]+taxes|12-157|collector.?s[\s_-]+(sale|deed)|excess[\s_-]+proceeds'
+
+enrichment:
+  enabled: true
+  cama: true          # CT statewide parcel + assessor (CAMA) data on data.ct.gov
+  sales_ratio: true   # town median sales ratio -> market value estimate
+  geocode: true       # US Census geocoder
+  flood: true         # FEMA National Flood Hazard Layer
+  business: true      # CT business registry status for LLC/corporate owners
+
+notify:
+  enabled: true
+  # ntfy topic to publish to. A NTFY_TOPIC repository secret, if set, takes precedence.
+  topic: gimmedemoghotwingsdemoghotwingscttaxsales
+  server: https://ntfy.sh
+  outside_area: false        # true = also alert for new properties anywhere in CT (low priority)
+  include_names: true        # include taxpayer / encumbrancer names in the private ntfy alert
+  high_priority_score: 60    # in-area properties at or above this score are sent as high priority
+  reminder_days: [7, 1]      # remind before in-area sales that are still scheduled
+  health_alert_every_days: 3 # repeat "source broken" alerts at most this often
+
+privacy:
+  # false keeps owner names, mailing addresses and encumbrancer names OUT of the committed
+  # data files (important for a public repo). They are still used for flags and alerts.
+  store_personal_details: false

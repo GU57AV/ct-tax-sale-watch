@@ -1,0 +1,50 @@
+name: Daily tax sale scan
+
+on:
+  schedule:
+    - cron: "17 11 * * *"   # 11:17 UTC = 6:17 am Eastern (7:17 during daylight time)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Print alerts instead of sending them"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Scan, research and alert
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+          NTFY_SERVER: ${{ vars.NTFY_SERVER }}
+          SOCRATA_APP_TOKEN: ${{ secrets.SOCRATA_APP_TOKEN }}
+        run: python -m taxsales run ${{ inputs.dry_run && '--dry-run' || '' }}
+
+      # Committing every run keeps history and stops GitHub from disabling the
+      # schedule after 60 days without repository activity.
+      - name: Commit data
+        run: |
+          git config user.name "tax-sale-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs
+          git diff --cached --quiet || git commit -m "scan $(date -u +%Y-%m-%d)"
+          git push
