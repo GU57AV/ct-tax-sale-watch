@@ -51,6 +51,8 @@ def property_message(p: dict, include_names: bool, personal: dict | None) -> tup
         when += f" {p['sale_time']}"
     lines.append(f"Sale: {when}" + (f" at {p['location']}" if p.get("location") else ""))
     lines.append(f"Amount due: {_money(p.get('amount_due'))}  |  Est. value: {_money(p.get('est_value'))}")
+    if p.get("deposit"):
+        lines.append(f"Bidder deposit: {_money(p['deposit'])} certified funds (see notice for payee)")
     if cama:
         bits = [cama.get("state_use_description"), cama.get("style_desc")]
         if cama.get("living_area") and cama.get("living_area") not in ("0", "0.0"):

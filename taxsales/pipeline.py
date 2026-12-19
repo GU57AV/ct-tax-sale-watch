@@ -260,6 +260,9 @@ class Run:
         self._send("New tax sale: " + title, msg, prio, ["house"], p["notice_url"], actions)
 
     def process_town_pages(self) -> None:
+        configured = {f"town:{p['town']}:{p['url']}" for p in self.cfg["sources"].get("town_pages") or []}
+        for stale in [k for k in self.store.health if k.startswith("town:") and k not in configured]:
+            del self.store.health[stale]  # page removed from config.yaml: forget its health record
         results = town_pages.fetch(self.http, self.cfg)
         docs = self.store.town_docs
         for r in results:

@@ -57,15 +57,16 @@ sources:
     - {town: East Lyme, url: "https://eltownhall.com/?s=tax+sale"}
     - {town: Old Lyme, url: "https://oldlyme-ct.gov/248/Tax-Office-Legal-Public-Notices"}
     - {town: Old Lyme, url: "https://oldlyme-ct.gov/245"}
-    - {town: Lyme, url: "https://townlyme.org/?s=tax+sale"}
-    - {town: Lyme, url: "https://townlyme.org/town-lyme-news/"}
+    # Lyme (townlyme.org) refuses automated requests, so it isn't watched here; check it by hand.
     - {town: Waterford, url: "https://waterfordct.org/196/Tax-Collector"}
     - {town: Groton, url: "https://groton-ct.gov/departments/finance/tax.php"}
     - {town: Montville, url: "https://www.townofmontville.org/department-services/tax-collection/"}
     - {town: New London, url: "https://newlondonct.gov/tax-collector"}
-    - {town: Salem, url: "https://www.salemct.gov/news"}
-    - {town: Stonington, url: "https://www.stonington-ct.gov/node/2171"}
-    - {town: North Stonington, url: "https://www.northstoningtonct.gov/tax-collector"}
+    - {town: Salem, url: "https://www.salemct.gov/CivicAlerts.aspx?CID=1"}
+    - {town: Stonington, url: "https://www.stonington-ct.gov/1414/Tax-Collector"}
+    - {town: Stonington, url: "https://www.stonington-ct.gov/CivicAlerts.aspx?CID=1"}
+    - {town: North Stonington, url: "https://www.northstoningtonct.gov/532/Tax-Collector"}
+    - {town: North Stonington, url: "https://www.northstoningtonct.gov/CivicAlerts.aspx?CID=1"}
     - {town: Colchester, url: "https://www.colchesterct.gov/node/29163"}
     - {town: East Haddam, url: "https://www.easthaddam.org/departments/tax_collector/legal-notices"}
 
