@@ -1,92 +1,92 @@
 {
  "cttaxsales": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-19T20:37:36+00:00",
-  "last_ok": "2026-12-19T20:37:36+00:00",
+  "last_check": "2026-12-19T20:45:18+00:00",
+  "last_ok": "2026-12-19T20:45:18+00:00",
   "ok": true
  },
  "town:Colchester:https://www.colchesterct.gov/node/29163": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-19T20:41:03+00:00",
-  "last_ok": "2026-12-19T20:41:03+00:00",
+  "last_check": "2026-12-19T20:45:33+00:00",
+  "last_ok": "2026-12-19T20:45:33+00:00",
   "ok": true
  },
  "town:East Haddam:https://www.easthaddam.org/departments/tax_collector/legal-notices": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-19T20:41:03+00:00",
-  "last_ok": "2026-12-19T20:41:03+00:00",
+  "last_check": "2026-12-19T20:45:33+00:00",
+  "last_ok": "2026-12-19T20:45:33+00:00",
   "ok": true
  },
  "town:East Lyme:https://eltownhall.com/?s=tax+sale": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-19T20:41:03+00:00",
-  "last_ok": "2026-12-19T20:41:03+00:00",
+  "last_check": "2026-12-19T20:45:33+00:00",
+  "last_ok": "2026-12-19T20:45:33+00:00",
   "ok": true
  },
  "town:Groton:https://groton-ct.gov/departments/finance/tax.php": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-19T20:41:03+00:00",
-  "last_ok": "2026-12-19T20:41:03+00:00",
+  "last_check": "2026-12-19T20:45:33+00:00",
+  "last_ok": "2026-12-19T20:45:33+00:00",
   "ok": true
- },
- "town:Lyme:https://townlyme.org/?s=tax+sale": {
-  "consecutive_failures": 1,
-  "last_check": "2026-12-19T20:41:03+00:00",
-  "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://townlyme.org/?s=tax+sale",
-  "ok": false
- },
- "town:Lyme:https://townlyme.org/town-lyme-news/": {
-  "consecutive_failures": 1,
-  "last_check": "2026-12-19T20:41:03+00:00",
-  "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://townlyme.org/town-lyme-news/",
-  "ok": false
  },
  "town:Montville:https://www.townofmontville.org/department-services/tax-collection/": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-19T20:41:03+00:00",
-  "last_ok": "2026-12-19T20:41:03+00:00",
+  "last_check": "2026-12-19T20:45:33+00:00",
+  "last_ok": "2026-12-19T20:45:33+00:00",
   "ok": true
  },
  "town:New London:https://newlondonct.gov/tax-collector": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-19T20:41:03+00:00",
-  "last_ok": "2026-12-19T20:41:03+00:00",
+  "last_check": "2026-12-19T20:45:33+00:00",
+  "last_ok": "2026-12-19T20:45:33+00:00",
   "ok": true
  },
- "town:North Stonington:https://www.northstoningtonct.gov/tax-collector": {
-  "consecutive_failures": 1,
-  "last_check": "2026-12-19T20:41:03+00:00",
-  "last_error": "HTTPError: 404 Client Error: Not Found for url: https://www.northstoningtonct.gov/tax-collector",
-  "ok": false
+ "town:North Stonington:https://www.northstoningtonct.gov/532/Tax-Collector": {
+  "consecutive_failures": 0,
+  "last_check": "2026-12-19T20:45:33+00:00",
+  "last_ok": "2026-12-19T20:45:33+00:00",
+  "ok": true
+ },
+ "town:North Stonington:https://www.northstoningtonct.gov/CivicAlerts.aspx?CID=1": {
+  "consecutive_failures": 0,
+  "last_check": "2026-12-19T20:45:33+00:00",
+  "last_ok": "2026-12-19T20:45:33+00:00",
+  "ok": true
  },
  "town:Old Lyme:https://oldlyme-ct.gov/245": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-19T20:41:03+00:00",
-  "last_ok": "2026-12-19T20:41:03+00:00",
+  "last_check": "2026-12-19T20:45:33+00:00",
+  "last_ok": "2026-12-19T20:45:33+00:00",
   "ok": true
  },
  "town:Old Lyme:https://oldlyme-ct.gov/248/Tax-Office-Legal-Public-Notices": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-19T20:41:03+00:00",
-  "last_ok": "2026-12-19T20:41:03+00:00",
+  "last_check": "2026-12-19T20:45:33+00:00",
+  "last_ok": "2026-12-19T20:45:33+00:00",
   "ok": true
  },
- "town:Salem:https://www.salemct.gov/news": {
-  "consecutive_failures": 1,
-  "last_check": "2026-12-19T20:41:03+00:00",
-  "last_error": "HTTPError: 404 Client Error: Not Found for url: https://www.salemct.gov/news",
-  "ok": false
+ "town:Salem:https://www.salemct.gov/CivicAlerts.aspx?CID=1": {
+  "consecutive_failures": 0,
+  "last_check": "2026-12-19T20:45:33+00:00",
+  "last_ok": "2026-12-19T20:45:33+00:00",
+  "ok": true
  },
- "town:Stonington:https://www.stonington-ct.gov/node/2171": {
-  "consecutive_failures": 1,
-  "last_check": "2026-12-19T20:41:03+00:00",
-  "last_error": "HTTPError: 404 Client Error: Not Found for url: https://www.stonington-ct.gov/node/2171",
-  "ok": false
+ "town:Stonington:https://www.stonington-ct.gov/1414/Tax-Collector": {
+  "consecutive_failures": 0,
+  "last_check": "2026-12-19T20:45:33+00:00",
+  "last_ok": "2026-12-19T20:45:33+00:00",
+  "ok": true
+ },
+ "town:Stonington:https://www.stonington-ct.gov/CivicAlerts.aspx?CID=1": {
+  "consecutive_failures": 0,
+  "last_check": "2026-12-19T20:45:33+00:00",
+  "last_ok": "2026-12-19T20:45:33+00:00",
+  "ok": true
  },
  "town:Waterford:https://waterfordct.org/196/Tax-Collector": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-19T20:41:03+00:00",
-  "last_ok": "2026-12-19T20:41:03+00:00",
+  "last_check": "2026-12-19T20:45:33+00:00",
+  "last_ok": "2026-12-19T20:45:33+00:00",
   "ok": true
  }
 }
