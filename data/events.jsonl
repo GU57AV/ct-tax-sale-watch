@@ -82,3 +82,5 @@
 {"detail": "East Haddam: Mill Rate", "key": "https://www.easthaddam.org/departments/tax_collector/mill-rate", "kind": "town_doc", "ts": "2026-12-19T20:41:03+00:00"}
 {"detail": "East Haddam: Online Tax Information", "key": "https://www.easthaddam.org/departments/tax_collector/online-tax-information", "kind": "town_doc", "ts": "2026-12-19T20:41:03+00:00"}
 {"detail": "East Haddam: Tax Sales", "key": "https://www.easthaddam.org/departments/tax_collector/tax-sales", "kind": "town_doc", "ts": "2026-12-19T20:41:03+00:00"}
+{"detail": "scheduled -> removed: No longer listed (usually paid in full or bankruptcy)", "key": "east-hampton|22-colchester-ave", "kind": "removed", "ts": "2026-12-21T20:14:18+00:00"}
+{"detail": "scheduled -> removed: No longer listed (usually paid in full or bankruptcy)", "key": "kent|149-kent-hollow-rd", "kind": "removed", "ts": "2026-12-21T20:14:18+00:00"}
