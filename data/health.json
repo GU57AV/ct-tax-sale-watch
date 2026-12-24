@@ -1,92 +1,92 @@
 {
  "cttaxsales": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-23T17:53:54+00:00",
-  "last_ok": "2026-12-23T17:53:54+00:00",
+  "last_check": "2026-12-24T17:43:08+00:00",
+  "last_ok": "2026-12-24T17:43:08+00:00",
   "ok": true
  },
  "town:Colchester:https://www.colchesterct.gov/node/29163": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-23T17:54:06+00:00",
-  "last_ok": "2026-12-23T17:54:06+00:00",
+  "last_check": "2026-12-24T17:43:22+00:00",
+  "last_ok": "2026-12-24T17:43:22+00:00",
   "ok": true
  },
  "town:East Haddam:https://www.easthaddam.org/departments/tax_collector/legal-notices": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-23T17:54:06+00:00",
-  "last_ok": "2026-12-23T17:54:06+00:00",
+  "last_check": "2026-12-24T17:43:22+00:00",
+  "last_ok": "2026-12-24T17:43:22+00:00",
   "ok": true
  },
  "town:East Lyme:https://eltownhall.com/?s=tax+sale": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-23T17:54:06+00:00",
-  "last_ok": "2026-12-23T17:54:06+00:00",
+  "last_check": "2026-12-24T17:43:22+00:00",
+  "last_ok": "2026-12-24T17:43:22+00:00",
   "ok": true
  },
  "town:Groton:https://groton-ct.gov/departments/finance/tax.php": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-23T17:54:06+00:00",
-  "last_ok": "2026-12-23T17:54:06+00:00",
+  "last_check": "2026-12-24T17:43:22+00:00",
+  "last_ok": "2026-12-24T17:43:22+00:00",
   "ok": true
  },
  "town:Montville:https://www.townofmontville.org/department-services/tax-collection/": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-23T17:54:06+00:00",
-  "last_ok": "2026-12-23T17:54:06+00:00",
+  "last_check": "2026-12-24T17:43:22+00:00",
+  "last_ok": "2026-12-24T17:43:22+00:00",
   "ok": true
  },
  "town:New London:https://newlondonct.gov/tax-collector": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-23T17:54:06+00:00",
-  "last_ok": "2026-12-23T17:54:06+00:00",
+  "last_check": "2026-12-24T17:43:22+00:00",
+  "last_ok": "2026-12-24T17:43:22+00:00",
   "ok": true
  },
  "town:North Stonington:https://www.northstoningtonct.gov/532/Tax-Collector": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-23T17:54:06+00:00",
-  "last_ok": "2026-12-23T17:54:06+00:00",
+  "last_check": "2026-12-24T17:43:22+00:00",
+  "last_ok": "2026-12-24T17:43:22+00:00",
   "ok": true
  },
  "town:North Stonington:https://www.northstoningtonct.gov/CivicAlerts.aspx?CID=1": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-23T17:54:06+00:00",
-  "last_ok": "2026-12-23T17:54:06+00:00",
+  "last_check": "2026-12-24T17:43:22+00:00",
+  "last_ok": "2026-12-24T17:43:22+00:00",
   "ok": true
  },
  "town:Old Lyme:https://oldlyme-ct.gov/245": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-23T17:54:06+00:00",
-  "last_ok": "2026-12-23T17:54:06+00:00",
+  "last_check": "2026-12-24T17:43:22+00:00",
+  "last_ok": "2026-12-24T17:43:22+00:00",
   "ok": true
  },
  "town:Old Lyme:https://oldlyme-ct.gov/248/Tax-Office-Legal-Public-Notices": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-23T17:54:06+00:00",
-  "last_ok": "2026-12-23T17:54:06+00:00",
+  "last_check": "2026-12-24T17:43:22+00:00",
+  "last_ok": "2026-12-24T17:43:22+00:00",
   "ok": true
  },
  "town:Salem:https://www.salemct.gov/CivicAlerts.aspx?CID=1": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-23T17:54:06+00:00",
-  "last_ok": "2026-12-23T17:54:06+00:00",
+  "last_check": "2026-12-24T17:43:22+00:00",
+  "last_ok": "2026-12-24T17:43:22+00:00",
   "ok": true
  },
  "town:Stonington:https://www.stonington-ct.gov/1414/Tax-Collector": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-23T17:54:06+00:00",
-  "last_ok": "2026-12-23T17:54:06+00:00",
+  "last_check": "2026-12-24T17:43:22+00:00",
+  "last_ok": "2026-12-24T17:43:22+00:00",
   "ok": true
  },
  "town:Stonington:https://www.stonington-ct.gov/CivicAlerts.aspx?CID=1": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-23T17:54:06+00:00",
-  "last_ok": "2026-12-23T17:54:06+00:00",
+  "last_check": "2026-12-24T17:43:22+00:00",
+  "last_ok": "2026-12-24T17:43:22+00:00",
   "ok": true
  },
  "town:Waterford:https://waterfordct.org/196/Tax-Collector": {
   "consecutive_failures": 0,
-  "last_check": "2026-12-23T17:54:06+00:00",
-  "last_ok": "2026-12-23T17:54:06+00:00",
+  "last_check": "2026-12-24T17:43:22+00:00",
+  "last_ok": "2026-12-24T17:43:22+00:00",
   "ok": true
  }
 }
