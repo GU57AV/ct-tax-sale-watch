@@ -87,3 +87,35 @@
 {"detail": "scheduled -> removed: No longer listed (usually paid in full or bankruptcy)", "key": "vernon|113-union-st", "kind": "removed", "ts": "2026-12-22T17:57:47+00:00"}
 {"detail": "scheduled -> removed: No longer listed (usually paid in full or bankruptcy)", "key": "east-hampton|36-chestnut-hill-rd", "kind": "removed", "ts": "2026-12-23T17:53:54+00:00"}
 {"detail": "scheduled -> removed: No longer listed (usually paid in full or bankruptcy)", "key": "vernon|9-kevin-dr", "kind": "removed", "ts": "2026-12-23T17:53:54+00:00"}
+{"detail": "scheduled 2027-02-02", "key": "mansfield|54-meadow-rd-a-k-a-54-meadowood-rd", "kind": "new", "ts": "2026-12-28T21:29:06+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|0-ledge-rd", "kind": "new", "ts": "2026-12-28T21:29:07+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|108-riverton-rd", "kind": "new", "ts": "2026-12-28T21:29:08+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|118-w-rd", "kind": "new", "ts": "2026-12-28T21:29:09+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|127-alpha-ave", "kind": "new", "ts": "2026-12-28T21:29:11+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|137-alpha-ave", "kind": "new", "ts": "2026-12-28T21:29:12+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|137-and-139-carey-ave", "kind": "new", "ts": "2026-12-28T21:29:14+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|141-carey-ave", "kind": "new", "ts": "2026-12-28T21:29:15+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|143-alpha-ave", "kind": "new", "ts": "2026-12-28T21:29:17+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|151-alpha-ave", "kind": "new", "ts": "2026-12-28T21:29:18+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|157-lincoln-ave", "kind": "new", "ts": "2026-12-28T21:29:20+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|159-lincoln-ave", "kind": "new", "ts": "2026-12-28T21:29:21+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|205-birch-st", "kind": "new", "ts": "2026-12-28T21:29:23+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|309-bayview-rd", "kind": "new", "ts": "2026-12-28T21:29:24+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|310-ledge-rd", "kind": "new", "ts": "2026-12-28T21:29:26+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|313-white-oak-trl", "kind": "new", "ts": "2026-12-28T21:29:27+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|318-white-oak-trl", "kind": "new", "ts": "2026-12-28T21:29:29+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|321-colebrook-rd", "kind": "new", "ts": "2026-12-28T21:29:30+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|322-joan-rd", "kind": "new", "ts": "2026-12-28T21:29:32+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|326-dedham-rd", "kind": "new", "ts": "2026-12-28T21:29:33+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|327-norcross-rd", "kind": "new", "ts": "2026-12-28T21:29:35+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|330-tiffany-rd", "kind": "new", "ts": "2026-12-28T21:29:36+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|332-roosevelt-trl", "kind": "new", "ts": "2026-12-28T21:29:38+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|334-and-0-norwood-rd", "kind": "new", "ts": "2026-12-28T21:29:39+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|358-norwood-rd", "kind": "new", "ts": "2026-12-28T21:29:41+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|503-n-main-st", "kind": "new", "ts": "2026-12-28T21:29:42+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|605-wynne-rd", "kind": "new", "ts": "2026-12-28T21:29:44+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|608-philmar-rd", "kind": "new", "ts": "2026-12-28T21:29:45+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|613-wynne-rd", "kind": "new", "ts": "2026-12-28T21:29:47+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|626-philmar-rd", "kind": "new", "ts": "2026-12-28T21:29:48+00:00"}
+{"detail": "scheduled 2027-03-16", "key": "winchester|632-jewell-rd", "kind": "new", "ts": "2026-12-28T21:29:50+00:00"}
+{"detail": "scheduled -> removed: No longer listed (usually paid in full or bankruptcy)", "key": "mansfield|54-meadow-rd", "kind": "removed", "ts": "2026-12-28T21:29:51+00:00"}
