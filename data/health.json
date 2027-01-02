@@ -1,92 +1,93 @@
 {
  "cttaxsales": {
   "consecutive_failures": 0,
-  "last_check": "2027-01-01T18:51:20+00:00",
-  "last_ok": "2027-01-01T18:51:20+00:00",
+  "last_check": "2027-01-02T17:23:57+00:00",
+  "last_ok": "2027-01-02T17:23:57+00:00",
   "ok": true
  },
  "town:Colchester:https://www.colchesterct.gov/node/29163": {
   "consecutive_failures": 0,
-  "last_check": "2027-01-01T18:51:32+00:00",
-  "last_ok": "2027-01-01T18:51:32+00:00",
+  "last_check": "2027-01-02T17:24:20+00:00",
+  "last_ok": "2027-01-02T17:24:20+00:00",
   "ok": true
  },
  "town:East Haddam:https://www.easthaddam.org/departments/tax_collector/legal-notices": {
   "consecutive_failures": 0,
-  "last_check": "2027-01-01T18:51:32+00:00",
-  "last_ok": "2027-01-01T18:51:32+00:00",
+  "last_check": "2027-01-02T17:24:20+00:00",
+  "last_ok": "2027-01-02T17:24:20+00:00",
   "ok": true
  },
  "town:East Lyme:https://eltownhall.com/?s=tax+sale": {
-  "consecutive_failures": 0,
-  "last_check": "2027-01-01T18:51:32+00:00",
+  "consecutive_failures": 1,
+  "last_check": "2027-01-02T17:24:20+00:00",
+  "last_error": "SSLError: HTTPSConnectionPool(host='eltownhall.com', port=443): Max retries exceeded with url: /?s=tax+sale (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'eltownhall.com'. (_ssl.c:1011)\")))",
   "last_ok": "2027-01-01T18:51:32+00:00",
-  "ok": true
+  "ok": false
  },
  "town:Groton:https://groton-ct.gov/departments/finance/tax.php": {
   "consecutive_failures": 0,
-  "last_check": "2027-01-01T18:51:32+00:00",
-  "last_ok": "2027-01-01T18:51:32+00:00",
+  "last_check": "2027-01-02T17:24:20+00:00",
+  "last_ok": "2027-01-02T17:24:20+00:00",
   "ok": true
  },
  "town:Montville:https://www.townofmontville.org/department-services/tax-collection/": {
   "consecutive_failures": 0,
-  "last_check": "2027-01-01T18:51:32+00:00",
-  "last_ok": "2027-01-01T18:51:32+00:00",
+  "last_check": "2027-01-02T17:24:20+00:00",
+  "last_ok": "2027-01-02T17:24:20+00:00",
   "ok": true
  },
  "town:New London:https://newlondonct.gov/tax-collector": {
   "consecutive_failures": 0,
-  "last_check": "2027-01-01T18:51:32+00:00",
-  "last_ok": "2027-01-01T18:51:32+00:00",
+  "last_check": "2027-01-02T17:24:20+00:00",
+  "last_ok": "2027-01-02T17:24:20+00:00",
   "ok": true
  },
  "town:North Stonington:https://www.northstoningtonct.gov/532/Tax-Collector": {
   "consecutive_failures": 0,
-  "last_check": "2027-01-01T18:51:32+00:00",
-  "last_ok": "2027-01-01T18:51:32+00:00",
+  "last_check": "2027-01-02T17:24:20+00:00",
+  "last_ok": "2027-01-02T17:24:20+00:00",
   "ok": true
  },
  "town:North Stonington:https://www.northstoningtonct.gov/CivicAlerts.aspx?CID=1": {
   "consecutive_failures": 0,
-  "last_check": "2027-01-01T18:51:32+00:00",
-  "last_ok": "2027-01-01T18:51:32+00:00",
+  "last_check": "2027-01-02T17:24:20+00:00",
+  "last_ok": "2027-01-02T17:24:20+00:00",
   "ok": true
  },
  "town:Old Lyme:https://oldlyme-ct.gov/245": {
   "consecutive_failures": 0,
-  "last_check": "2027-01-01T18:51:32+00:00",
-  "last_ok": "2027-01-01T18:51:32+00:00",
+  "last_check": "2027-01-02T17:24:20+00:00",
+  "last_ok": "2027-01-02T17:24:20+00:00",
   "ok": true
  },
  "town:Old Lyme:https://oldlyme-ct.gov/248/Tax-Office-Legal-Public-Notices": {
   "consecutive_failures": 0,
-  "last_check": "2027-01-01T18:51:32+00:00",
-  "last_ok": "2027-01-01T18:51:32+00:00",
+  "last_check": "2027-01-02T17:24:20+00:00",
+  "last_ok": "2027-01-02T17:24:20+00:00",
   "ok": true
  },
  "town:Salem:https://www.salemct.gov/CivicAlerts.aspx?CID=1": {
   "consecutive_failures": 0,
-  "last_check": "2027-01-01T18:51:32+00:00",
-  "last_ok": "2027-01-01T18:51:32+00:00",
+  "last_check": "2027-01-02T17:24:20+00:00",
+  "last_ok": "2027-01-02T17:24:20+00:00",
   "ok": true
  },
  "town:Stonington:https://www.stonington-ct.gov/1414/Tax-Collector": {
   "consecutive_failures": 0,
-  "last_check": "2027-01-01T18:51:32+00:00",
-  "last_ok": "2027-01-01T18:51:32+00:00",
+  "last_check": "2027-01-02T17:24:20+00:00",
+  "last_ok": "2027-01-02T17:24:20+00:00",
   "ok": true
  },
  "town:Stonington:https://www.stonington-ct.gov/CivicAlerts.aspx?CID=1": {
   "consecutive_failures": 0,
-  "last_check": "2027-01-01T18:51:32+00:00",
-  "last_ok": "2027-01-01T18:51:32+00:00",
+  "last_check": "2027-01-02T17:24:20+00:00",
+  "last_ok": "2027-01-02T17:24:20+00:00",
   "ok": true
  },
  "town:Waterford:https://waterfordct.org/196/Tax-Collector": {
   "consecutive_failures": 0,
-  "last_check": "2027-01-01T18:51:32+00:00",
-  "last_ok": "2027-01-01T18:51:32+00:00",
+  "last_check": "2027-01-02T17:24:20+00:00",
+  "last_ok": "2027-01-02T17:24:20+00:00",
   "ok": true
  }
 }
